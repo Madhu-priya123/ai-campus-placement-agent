@@ -1,4 +1,4 @@
-﻿"""
+"""
 Tracker feature area routes & endpoints (#553).
 Handles job application pipelines, calendar integration, reminders, and checklists.
 """
@@ -185,8 +185,8 @@ def streak_tracker_view():
     ]
     informative_message = (
         "You haven't started your preparation streak yet! Complete a meaningful activity "
-        "â€” like analyzing your resume, practicing DSA problems, completing a company checklist item, "
-        "or taking a mock interview â€” to ignite your streak today."
+        "— like analyzing your resume, practicing DSA problems, completing a company checklist item, "
+        "or taking a mock interview — to ignite your streak today."
     ) if not streak.get("has_started") else None
 
     return render_template(
