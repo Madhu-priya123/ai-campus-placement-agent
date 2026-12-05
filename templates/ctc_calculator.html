@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -62,7 +62,7 @@
       <div class="d-flex align-items-start gap-3">
         <i class="fa-solid fa-circle-info text-primary fs-4 mt-1 flex-shrink-0"></i>
         <div>
-          <h6 class="fw-bold mb-1 text-dark">Estimates Only — Not Tax or Legal Advice</h6>
+          <h6 class="fw-bold mb-1 text-dark">Estimates Only â€” Not Tax or Legal Advice</h6>
           <p class="small text-secondary mb-0">
             {{ assumptions.disclaimer or "These calculations are estimates provided for placement comparison purposes only and do not constitute certified tax, legal, or financial advice. Actual payroll deductions may vary depending on employer salary structures, state professional tax rules, opt-in benefits, and individual tax declarations." }}
           </p>
@@ -84,7 +84,7 @@
         <h5 class="fw-bold mb-0 text-dark">
           <i class="fa-solid fa-briefcase text-primary me-2"></i> Enter Job Offer Components (Up to 3 Offers)
         </h5>
-        <span class="small text-muted">All monetary values in INR (₹ / LPA)</span>
+        <span class="small text-muted">All monetary values in INR (â‚¹ / LPA)</span>
       </div>
 
       <form id="ctcCalculatorForm" novalidate>
@@ -103,34 +103,34 @@
               </div>
               <div class="mb-3">
                 <label for="fixed_1" class="form-label small fw-semibold text-dark">
-                  Annual Fixed Pay (₹) <span class="text-danger">*</span>
+                  Annual Fixed Pay (â‚¹) <span class="text-danger">*</span>
                 </label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-fixed-pay" id="fixed_1" placeholder="e.g. 1200000" required>
                 </div>
                 <div class="form-text small text-muted">Guaranteed gross fixed salary before deductions</div>
               </div>
               <div class="mb-3">
-                <label for="variable_1" class="form-label small fw-semibold text-dark">Annual Variable Pay / Bonus (₹)</label>
+                <label for="variable_1" class="form-label small fw-semibold text-dark">Annual Variable Pay / Bonus (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-variable-pay" id="variable_1" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Performance incentive (not in regular monthly pay)</div>
               </div>
               <div class="mb-3">
-                <label for="joining_1" class="form-label small fw-semibold text-dark">One-Time Joining Bonus (₹)</label>
+                <label for="joining_1" class="form-label small fw-semibold text-dark">One-Time Joining Bonus (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-joining-bonus" id="joining_1" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Signing incentive paid once in year 1</div>
               </div>
               <div class="mb-2">
-                <label for="pf_1" class="form-label small fw-semibold text-dark">Annual Employer PF Contribution (₹)</label>
+                <label for="pf_1" class="form-label small fw-semibold text-dark">Annual Employer PF Contribution (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-employer-pf" id="pf_1" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Part of CTC package (retirement benefit)</div>
@@ -150,33 +150,33 @@
                 <input type="text" class="form-control rounded-pill input-company-name" id="comp_2" placeholder="e.g. Microsoft or IT Major" value="Offer 2">
               </div>
               <div class="mb-3">
-                <label for="fixed_2" class="form-label small fw-semibold text-dark">Annual Fixed Pay (₹)</label>
+                <label for="fixed_2" class="form-label small fw-semibold text-dark">Annual Fixed Pay (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-fixed-pay" id="fixed_2" placeholder="e.g. 1400000">
                 </div>
                 <div class="form-text small text-muted">Guaranteed gross fixed salary before deductions</div>
               </div>
               <div class="mb-3">
-                <label for="variable_2" class="form-label small fw-semibold text-dark">Annual Variable Pay / Bonus (₹)</label>
+                <label for="variable_2" class="form-label small fw-semibold text-dark">Annual Variable Pay / Bonus (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-variable-pay" id="variable_2" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Performance incentive</div>
               </div>
               <div class="mb-3">
-                <label for="joining_2" class="form-label small fw-semibold text-dark">One-Time Joining Bonus (₹)</label>
+                <label for="joining_2" class="form-label small fw-semibold text-dark">One-Time Joining Bonus (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-joining-bonus" id="joining_2" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Signing incentive</div>
               </div>
               <div class="mb-2">
-                <label for="pf_2" class="form-label small fw-semibold text-dark">Annual Employer PF Contribution (₹)</label>
+                <label for="pf_2" class="form-label small fw-semibold text-dark">Annual Employer PF Contribution (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-employer-pf" id="pf_2" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Part of CTC package</div>
@@ -196,33 +196,33 @@
                 <input type="text" class="form-control rounded-pill input-company-name" id="comp_3" placeholder="e.g. Amazon or Unicorn" value="Offer 3">
               </div>
               <div class="mb-3">
-                <label for="fixed_3" class="form-label small fw-semibold text-dark">Annual Fixed Pay (₹)</label>
+                <label for="fixed_3" class="form-label small fw-semibold text-dark">Annual Fixed Pay (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-fixed-pay" id="fixed_3" placeholder="e.g. 1000000">
                 </div>
                 <div class="form-text small text-muted">Guaranteed gross fixed salary before deductions</div>
               </div>
               <div class="mb-3">
-                <label for="variable_3" class="form-label small fw-semibold text-dark">Annual Variable Pay / Bonus (₹)</label>
+                <label for="variable_3" class="form-label small fw-semibold text-dark">Annual Variable Pay / Bonus (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-variable-pay" id="variable_3" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Performance incentive</div>
               </div>
               <div class="mb-3">
-                <label for="joining_3" class="form-label small fw-semibold text-dark">One-Time Joining Bonus (₹)</label>
+                <label for="joining_3" class="form-label small fw-semibold text-dark">One-Time Joining Bonus (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-joining-bonus" id="joining_3" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Signing incentive</div>
               </div>
               <div class="mb-2">
-                <label for="pf_3" class="form-label small fw-semibold text-dark">Annual Employer PF Contribution (₹)</label>
+                <label for="pf_3" class="form-label small fw-semibold text-dark">Annual Employer PF Contribution (â‚¹)</label>
                 <div class="input-group">
-                  <span class="input-group-text rounded-start-pill bg-white border-end-0">₹</span>
+                  <span class="input-group-text rounded-start-pill bg-white border-end-0">â‚¹</span>
                   <input type="number" min="0" step="1000" class="form-control rounded-end-pill input-employer-pf" id="pf_3" placeholder="0" value="0">
                 </div>
                 <div class="form-text small text-muted">Part of CTC package</div>
@@ -263,7 +263,7 @@
               <span class="small fw-semibold text-success" id="highlightInHandCompany"></span>
             </div>
             <div class="d-flex align-items-baseline gap-2 mt-2">
-              <h3 class="fw-bold text-success mb-0" id="highlightInHandAmount">₹0</h3>
+              <h3 class="fw-bold text-success mb-0" id="highlightInHandAmount">â‚¹0</h3>
               <span class="text-muted small">/ month take-home</span>
             </div>
             <div class="small text-secondary mt-1">Maximizes cash deposited into your bank account on payday.</div>
@@ -279,7 +279,7 @@
               <span class="small fw-semibold text-primary" id="highlightGuaranteedCompany"></span>
             </div>
             <div class="d-flex align-items-baseline gap-2 mt-2">
-              <h3 class="fw-bold text-primary mb-0" id="highlightGuaranteedAmount">₹0</h3>
+              <h3 class="fw-bold text-primary mb-0" id="highlightGuaranteedAmount">â‚¹0</h3>
               <span class="text-muted small">/ year fixed</span>
             </div>
             <div class="small text-secondary mt-1">Guaranteed baseline regardless of company or individual review metrics.</div>
@@ -315,7 +315,13 @@
             <i class="fa-solid fa-sliders text-primary me-2"></i> Payroll &amp; Tax Assumptions ({{ assumptions.financial_year }})
           </h5>
         </div>
-        <span class="badge bg-secondary-subtle text-dark border px-3 py-1 rounded-pill small">
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <label for="financialYearSelect" class="small fw-semibold text-secondary mb-0">Financial year</label>
+          <select id="financialYearSelect" class="form-select form-select-sm" style="width: 145px;" aria-label="Select financial year">
+            <option value="FY 2024-25" {% if assumptions.financial_year == "FY 2024-25" %}selected{% endif %}>FY 2024-25</option>
+            <option value="FY 2025-26" {% if assumptions.financial_year == "FY 2025-26" %}selected{% endif %}>FY 2025-26</option>
+          </select>
+          <span class="badge bg-secondary-subtle text-dark border px-3 py-1 rounded-pill small">
           Regime: {{ assumptions.tax_regime }}
         </span>
       </div>
@@ -328,7 +334,7 @@
         <div class="col-sm-6 col-md-3">
           <div class="p-3 bg-light rounded-3 border text-center h-100">
             <span class="text-muted small d-block mb-1">Standard Deduction</span>
-            <strong class="fs-5 text-dark">₹{{ assumptions.standard_deduction | format_inr }}</strong>
+            <strong class="fs-5 text-dark">â‚¹{{ assumptions.standard_deduction | format_inr }}</strong>
             <span class="d-block small text-muted mt-1">Section 16 (ia)</span>
           </div>
         </div>
@@ -349,8 +355,8 @@
         <div class="col-sm-6 col-md-3">
           <div class="p-3 bg-light rounded-3 border text-center h-100">
             <span class="text-muted small d-block mb-1">Professional Tax</span>
-            <strong class="fs-5 text-dark">₹{{ assumptions.professional_tax_monthly | format_inr }}/mo</strong>
-            <span class="d-block small text-muted mt-1">₹{{ assumptions.professional_tax_annual | format_inr }}/year</span>
+            <strong class="fs-5 text-dark">â‚¹{{ assumptions.professional_tax_monthly | format_inr }}/mo</strong>
+            <span class="d-block small text-muted mt-1">â‚¹{{ assumptions.professional_tax_annual | format_inr }}/year</span>
           </div>
         </div>
       </div>
@@ -373,7 +379,7 @@
               <td><span class="badge {% if slab.rate == 0 %}bg-success-subtle text-success{% else %}bg-primary-subtle text-primary{% endif %}">{{ slab.rate }}%</span></td>
               <td class="text-muted">
                 {% if slab.from < assumptions.tax_rebate_limit_87a and (slab.to is none or slab.to <= assumptions.tax_rebate_limit_87a) %}
-                  Rebate u/s 87A applies if total taxable income &le; ₹{{ assumptions.tax_rebate_limit_87a | format_inr }}
+                  Rebate u/s 87A applies if total taxable income &le; â‚¹{{ assumptions.tax_rebate_limit_87a | format_inr }}
                 {% elif slab.from == 0 %}
                   Exempt slab
                 {% else %}
@@ -413,6 +419,12 @@
   <!-- Pass Server-Loaded Assumptions to JavaScript -->
   <script>
     window.CALCULATOR_ASSUMPTIONS = {{ assumptions|tojson|safe }};
+
+    document.getElementById("financialYearSelect").addEventListener("change", function () {
+      const url = new URL(window.location.href);
+      url.searchParams.set("financial_year", this.value);
+      window.location.href = url.toString();
+    });
   </script>
 
   <!-- Bootstrap 5 JS Bundle -->

@@ -1,4 +1,4 @@
-"""
+﻿"""
 Tracker feature area routes & endpoints (#553).
 Handles job application pipelines, calendar integration, reminders, and checklists.
 """
@@ -185,8 +185,8 @@ def streak_tracker_view():
     ]
     informative_message = (
         "You haven't started your preparation streak yet! Complete a meaningful activity "
-        "— like analyzing your resume, practicing DSA problems, completing a company checklist item, "
-        "or taking a mock interview — to ignite your streak today."
+        "â€” like analyzing your resume, practicing DSA problems, completing a company checklist item, "
+        "or taking a mock interview â€” to ignite your streak today."
     ) if not streak.get("has_started") else None
 
     return render_template(
@@ -2281,22 +2281,33 @@ def api_convert_calendar_time():
 @tracker_bp.route("/ctc-calculator", methods=["GET"])
 def ctc_calculator_view():
     """
-    Renders the CTC to In-Hand Salary and Multi-Offer Comparison Calculator (#428).
-    Loads configurable tax slabs, deductions, and assumptions from data/salary_calculator_assumptions.json.
+    Renders the CTC calculator using the selected financial year's assumptions.
     """
     from utils.ctc_calculator_service import load_calculator_assumptions
-    assumptions = load_calculator_assumptions()
-    return render_template("ctc_calculator.html", assumptions=assumptions)
+
+    financial_year = request.args.get("financial_year")
+
+    try:
+        assumptions = load_calculator_assumptions(financial_year)
+        return render_template(
+            "ctc_calculator.html",
+            assumptions=assumptions
+        )
+    except ValueError as val_err:
+        return jsonify({
+            "success": False,
+            "error": str(val_err)
+        }), 400
 
 
 @tracker_bp.route("/api/ctc-calculator/compare", methods=["POST"])
 def api_ctc_calculator_compare():
     """
-    Validates salary components and returns comparative in-hand take-home metrics (#428).
-    Rejects negative amounts, invalid data types, and computes side-by-side breakdowns.
+    Calculates salary comparisons using the requested financial year.
     """
     payload = request.get_json(silent=True) or {}
     offers_data = payload.get("offers")
+    financial_year = payload.get("financial_year")
 
     if not offers_data or not isinstance(offers_data, list):
         return jsonify({
@@ -2305,23 +2316,29 @@ def api_ctc_calculator_compare():
         }), 400
 
     from utils.ctc_calculator_service import compare_offers
+
     try:
-        comparison_result = compare_offers(offers_data)
+        comparison_result = compare_offers(
+            offers_data,
+            financial_year=financial_year
+        )
         return jsonify(comparison_result), 200
+
     except ValueError as val_err:
         return jsonify({
             "success": False,
             "error": str(val_err)
         }), 400
+
     except Exception as exc:
-        logger.error(f"Unexpected error in /api/ctc-calculator/compare: {exc}")
+        logger.error(
+            f"Unexpected error in /api/ctc-calculator/compare: {exc}"
+        )
         return jsonify({
             "success": False,
             "error": "Failed to calculate salary offer comparison. Please review your inputs."
         }), 500
 
-
-# =====================================================================
 # APPLICATION OFFER DECISION NOTES ROUTES (#515)
 # =====================================================================
 
@@ -3215,8 +3232,3 @@ def api_application_reflections_list(app_id: str):
         return resp, 200
     except Exception as exc:
         return _reflection_error_response(exc)
-
-
-
-
-
